@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Gourav
 
-<!--
-**gourav-k-shaw/gourav-k-shaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer turned ML systems researcher. I break training runs, measure what happens, and write down why.
 
-Here are some ideas to get you started:
+IIT Kharagpur BTech. Currently working through ML from math to systems, in public, and publishing what I build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Now:** [one line on your current focus, e.g. "reproducing a quantization paper"]
+
+## Best work
+
+_Replace these with your three best plots once you have them._
+
+- [ ] Plot 1: [title and link]
+- [ ] Plot 2: [title and link]
+- [ ] Plot 3: [title and link]
+
+## Where I write and share
+
+- Notebook: [llm-research-log](https://github.com/gourav-k-shaw/llm-research-log)
+- LinkedIn: [add link]
+- Medium: [add link]
+- Substack: [add link]
