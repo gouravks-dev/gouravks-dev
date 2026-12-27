@@ -12,8 +12,8 @@ Working at Qualcomm, Hyderabad !
 | --- | --- |
 | **Qualcomm** (now) | Backend infrastructure and AI |
 | **Ushur AI** | Backend |
-| **Blaze AI** (YC), intern | Engineering and product |
-| **GeeksforGeeks**, intern | Engineering and product |
+| **Blaze AI** (YC), intern | Engineering and Product |
+| **GeeksforGeeks**, intern | Engineering and Product |
 | **cult.fit**, intern | Backend |
 
 ## Work in progress
@@ -32,7 +32,7 @@ Working at Qualcomm, Hyderabad !
 
 ## The AFK life
 
-sometimes you'll find me at the gym, in the pool, out on a run, or pretending as a olympian shuttler. 
+sometimes you'll find me at the gym, in the pool, out on a run, or pretending to be an olympian shuttler. 
 
-I'm deeply intrested in the trifecta of with technology, business and finance, often doing more talk and less work around it xD - working on to make the opposite true !!
+I'm deeply intrested in the trifecta of technology, business and finance, often doing more talk and less work around it xD - working to make the opposite true !!
 
