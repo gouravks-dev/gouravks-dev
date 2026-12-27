@@ -2,7 +2,7 @@
 
 **Software engineer with a deep interest in infrastructure, cloud and AI.**
 
-I work on backend infrastructure and AI at Qualcomm, in Hyderabad. I like scalable distributed systems: the kind that keep running when a worker dies halfway through the job. I graduated from IIT Kharagpur in 2024.
+Working at Qualcomm, Hyderabad !
 
 [gouravks.com ↗](https://gouravks.com) · [LinkedIn](https://www.linkedin.com/in/gouraviitkgp/) · [Substack](https://substack.com/@gouravks) · [Medium](https://medium.com/@im-gourav) · [X](https://x.com/gourav_ks8) · [Book a call](https://cal.com/gouravks/call)
 
@@ -32,8 +32,7 @@ I work on backend infrastructure and AI at Qualcomm, in Hyderabad. I like scalab
 
 ## The AFK life
 
-You'll find me at the gym, in the pool, out on a run, or losing badminton matches with great consistency.
+sometimes you'll find me at the gym, in the pool, out on a run, or pretending as a olympian shuttler. 
 
-I'm obsessed with technology, business and finance, which mostly results in unsolicited opinions at dinner parties.
+I'm deeply intrested in the trifecta of with technology, business and finance, often doing more talk and less work around it xD - working on to make the opposite true !!
 
-Long-term roadmap: retire to the woods, grow vegetables, drive a locomotive, and teach kids about math and life. No ETA yet.
