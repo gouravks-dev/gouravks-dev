@@ -1,22 +1,39 @@
-# Hi, I'm Gourav
+# Hi, I'm Gourav 👋
 
-Backend engineer turned ML systems researcher. I break training runs, measure what happens, and write down why.
+**Software engineer with a deep interest in infrastructure, cloud and AI.**
 
-IIT Kharagpur BTech. Currently working through ML from math to systems, in public, and publishing what I build.
+I work on backend infrastructure and AI at Qualcomm, in Hyderabad. I like scalable distributed systems: the kind that keep running when a worker dies halfway through the job. I graduated from IIT Kharagpur in 2024.
 
-**Now:** [one line on your current focus, e.g. "reproducing a quantization paper"]
+[gouravks.com ↗](https://gouravks.com) · [LinkedIn](https://www.linkedin.com/in/gouraviitkgp/) · [Substack](https://substack.com/@gouravks) · [Medium](https://medium.com/@im-gourav) · [X](https://x.com/gourav_ks8) · [Book a call](https://cal.com/gouravks/call)
 
-## Best work
+## Where I've worked
 
-_Replace these with your three best plots once you have them._
+| Company | What I worked on |
+| --- | --- |
+| **Qualcomm** (now) | Backend infrastructure and AI |
+| **Ushur AI** | Backend |
+| **Blaze AI** (YC), intern | Engineering and product |
+| **GeeksforGeeks**, intern | Engineering and product |
+| **cult.fit**, intern | Backend |
 
-- [ ] Plot 1: [title and link]
-- [ ] Plot 2: [title and link]
-- [ ] Plot 3: [title and link]
+## Work in progress
 
-## Where I write and share
+- **[postgres-job-queue](https://github.com/gouravks-dev/postgres-job-queue)**: a job queue built on Postgres. The end goal is a live demo where you can crash a worker and watch the system recover, with [a plan to scale](https://github.com/gouravks-dev/postgres-job-queue/blob/main/docs/SCALING.md) from 100 thousand to 100 million users.
+- **[llm-research-log](https://github.com/gouravks-dev/llm-research-log)**: my public notebook for learning how LLMs work, from the math up to the systems that run them.
 
-- Notebook: [llm-research-log](https://github.com/gourav-k-shaw/llm-research-log)
-- LinkedIn: [add link]
-- Medium: [add link]
-- Substack: [add link]
+## What I work with
+
+- **Languages:** Java, C#, Python, TypeScript
+- **Backend:** Spring Boot, .NET, REST APIs, WebSockets
+- **Data and messaging:** PostgreSQL, Redis, RabbitMQ
+- **Cloud and infra:** AWS, Kubernetes, Docker
+- **Everyday tools:** Linux, Git and a lot of time on the command line
+- **Interests:** distributed systems, AI infrastructure, LLM applications
+
+## The AFK life
+
+You'll find me at the gym, in the pool, out on a run, or losing badminton matches with great consistency.
+
+I'm obsessed with technology, business and finance, which mostly results in unsolicited opinions at dinner parties.
+
+Long-term roadmap: retire to the woods, grow vegetables, drive a locomotive, and teach kids about math and life. No ETA yet.
