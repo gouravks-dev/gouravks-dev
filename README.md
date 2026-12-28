@@ -34,5 +34,5 @@ Working at Qualcomm, Hyderabad !
 
 sometimes you'll find me at the gym, in the pool, out on a run, or pretending to be an olympian shuttler. 
 
-I'm deeply intrested in the trifecta of technology, business and finance, often doing more talk and less work around it xD - working to make the opposite true !!
+I'm deeply interested in the trifecta of technology, business and finance, often doing more talk and less work around it xD - working to make the opposite true !!
 
