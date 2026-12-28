@@ -4,7 +4,7 @@
 
 Working at Qualcomm, Hyderabad !
 
-[gouravks.com ↗](https://gouravks.com) · [LinkedIn](https://www.linkedin.com/in/gouraviitkgp/) · [Substack](https://substack.com/@gouravks) · [Medium](https://medium.com/@im-gourav) · [X](https://x.com/gourav_ks8) · [Strava](https://www.strava.com/athletes/834208992) · [Book a call](https://cal.com/gouravks/call)
+[gouravks.com ↗](https://gouravks.com) · [LinkedIn](https://www.linkedin.com/in/gouraviitkgp/) · [Substack](https://substack.com/@gouravks) · [Medium](https://medium.com/@im-gourav) · [X](https://x.com/imgouravks) · [Strava](https://www.strava.com/athletes/834208992) · [Book a call](https://cal.com/gouravks/call)
 
 ## Where I've worked
 
@@ -35,4 +35,3 @@ Working at Qualcomm, Hyderabad !
 sometimes you'll find me at the gym, in the pool, out on a run, or pretending to be an olympian shuttler. 
 
 I'm deeply interested in the trifecta of technology, business and finance, often doing more talk and less work around it xD - working to make the opposite true !!
-
