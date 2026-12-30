@@ -11,7 +11,7 @@ Working at Qualcomm, Hyderabad !
 | Company | What I worked on |
 | --- | --- |
 | **Qualcomm** (now) | Backend infrastructure and AI |
-| **Ushur AI** | Backend |
+| **Ushur AI** | Backend infrastructure and AI |
 | **Blaze AI** (YC), intern | Engineering and Product |
 | **GeeksforGeeks**, intern | Engineering and Product |
 | **cult.fit**, intern | Backend |
