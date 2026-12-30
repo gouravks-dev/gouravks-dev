@@ -2,7 +2,8 @@
 
 **Software engineer with profound interest in Backend Systems, Infrastructure, AI and LLM workloads.**
 
-Working at Qualcomm, Hyderabad !
+Work -> Qualcomm, Hyderabad !<br>
+School -> IIT Kharagpur !
 
 [gouravks.com ↗](https://gouravks.com) · [LinkedIn](https://www.linkedin.com/in/gouraviitkgp/) · [Substack](https://substack.com/@gouravks) · [Medium](https://medium.com/@im-gourav) · [X](https://x.com/imgouravks) · [Strava](https://www.strava.com/athletes/834208992) · [Book a call](https://cal.com/gouravks/call)
 
