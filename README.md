@@ -1,6 +1,6 @@
 # Hi, I'm Gourav 👋
 
-**Software engineer with a deep interest in Backend Systems, Infrastructure, AI and LLM workloads.**
+**Software engineer with profound interest in Backend Systems, Infrastructure, AI and LLM workloads.**
 
 Working at Qualcomm, Hyderabad !
 
