@@ -29,7 +29,7 @@ Working at Qualcomm, Hyderabad !
 - **Data and messaging:** PostgreSQL, Redis, RabbitMQ
 - **Cloud and infra:** AWS, Kubernetes, Docker
 - **Everyday tools:** Linux, Git and a lot of time on the command line
-- **Interests:** distributed systems, AI infrastructure, LLM applications
+- **Interests:** distributed systems, AI infrastructure, LLM applications, cybersecurity
 
 ## The AFK life
 
