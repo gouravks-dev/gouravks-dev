@@ -23,13 +23,13 @@ Working at Qualcomm, Hyderabad !
 
 ## What I work with
 
-- **AI and LLMs:** MCP, LLM workloads, RAG, embeddings and vector search (FAISS), AI agents, Claude Code
+- **AI and LLMs:** MCP, llm workloads, RAG, embeddings and vector search (faiss), AI agents, Claude Code
 - **Languages:** Java, C#, Python, TypeScript
 - **Backend:** Spring Boot, .NET, REST APIs, WebSockets
 - **Data and messaging:** PostgreSQL, Redis, RabbitMQ
 - **Cloud and infra:** AWS, Kubernetes, Docker
 - **Everyday tools:** Linux, Git and a lot of time on the command line
-- **Interests:** distributed systems, AI infrastructure, LLM applications, cybersecurity
+- **Interests:** distributed systems, AI infrastructure, llm applications, cybersecurity
 
 ## The AFK life
 
