@@ -23,6 +23,7 @@ Working at Qualcomm, Hyderabad !
 
 ## What I work with
 
+- **AI and LLMs:** MCP (Model Context Protocol), LLM workloads, RAG, embeddings and vector search (FAISS), AI agents, Claude Code
 - **Languages:** Java, C#, Python, TypeScript
 - **Backend:** Spring Boot, .NET, REST APIs, WebSockets
 - **Data and messaging:** PostgreSQL, Redis, RabbitMQ
